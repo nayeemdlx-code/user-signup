@@ -1,0 +1,267 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 32px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.layout {
+  width: 100%;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 24px;
+}
+
+.hero-card {
+  background: #020617;
+  color: white;
+  border-radius: 30px;
+  padding: 42px;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.18);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.icon-box {
+  width: 58px;
+  height: 58px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.hero-card h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1;
+  margin: 0;
+  letter-spacing: -0.05em;
+}
+
+.hero-card p {
+  margin: 20px 0 0;
+  max-width: 480px;
+  color: #cbd5e1;
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.progress-card {
+  margin-top: 34px;
+  padding: 18px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.progress-card span {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.progress-track {
+  height: 12px;
+  background: rgba(255, 255, 255, 0.13);
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 12px 0 10px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: white;
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.form-card {
+  background: white;
+  border-radius: 30px;
+  padding: 34px;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.12);
+}
+
+form {
+  display: grid;
+  gap: 20px;
+}
+
+.form-header h2 {
+  margin: 0;
+  font-size: 30px;
+  letter-spacing: -0.03em;
+}
+
+.form-header p {
+  margin: 6px 0 0;
+  color: #64748b;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+}
+
+label span {
+  font-weight: 650;
+  font-size: 14px;
+  color: #334155;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 14px 16px;
+  background: white;
+  transition: 0.2s ease;
+}
+
+.input-box:focus-within {
+  border-color: #020617;
+  box-shadow: 0 0 0 4px rgba(2, 6, 23, 0.06);
+}
+
+.input-box svg {
+  color: #94a3b8;
+  flex: 0 0 auto;
+}
+
+.input-box input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #0f172a;
+}
+
+.primary-btn,
+.secondary-btn {
+  border: 0;
+  cursor: pointer;
+  border-radius: 18px;
+  min-height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-weight: 750;
+  transition: 0.2s ease;
+}
+
+.primary-btn {
+  background: #020617;
+  color: white;
+  width: 100%;
+  font-size: 16px;
+}
+
+.primary-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 16px 30px rgba(2, 6, 23, 0.2);
+}
+
+.secondary-btn {
+  background: #f1f5f9;
+  color: #0f172a;
+  padding: 0 16px;
+}
+
+.secondary-btn:hover {
+  background: #e2e8f0;
+}
+
+.note {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #64748b;
+}
+
+.alert {
+  margin-bottom: 20px;
+  border-radius: 18px;
+  padding: 14px 16px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.alert.success {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
+.alert.error {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.signed-card {
+  background: #f1f5f9;
+  border-radius: 20px;
+  padding: 18px;
+  display: grid;
+  gap: 5px;
+}
+
+.signed-card span {
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.signed-card strong {
+  font-size: 20px;
+}
+
+@media (max-width: 860px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-card,
+  .form-card {
+    padding: 26px;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+  }
+
+  .secondary-btn {
+    width: 100%;
+  }
+}
